@@ -337,3 +337,10 @@ h1, h2, h3, p { margin-top: 0; }
   .listen-section { padding: 72px 18px 75px; }
   .contact-section { padding: 64px 18px 70px; }
 }
+
+
+/* Keep decorative non-green lettering as originally styled */
+.wordmark-icon, .creator-avatar, .avatar-stack span,
+.episode-art-mark, .host-initial, .guest-monogram {
+  font-style: italic;
+}
