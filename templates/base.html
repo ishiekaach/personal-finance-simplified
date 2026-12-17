@@ -46,5 +46,8 @@
     <span class="footer-copy">© {{ now() | date(format="%Y") }} {{ config.extra.show_name }}</span>
   </footer>
   <script src="{{ get_url(path='contact-form.js') }}" defer></script>
+  <!-- Cloudflare Web Analytics -->
+  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5badda316bbd4440a34e89a83880c182"}'></script>
+  <!-- End Cloudflare Web Analytics -->
 </body>
 </html>
