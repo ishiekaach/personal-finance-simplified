@@ -21,7 +21,7 @@ zola build
 1. Create a GitHub repository and push this project to its `main` branch.
 2. In the repository, open **Settings → Pages** and set the build and deployment source to **GitHub Actions**.
 3. The workflow in `.github/workflows/deploy.yml` checks and builds pull requests and deploys pushes to `main`.
-4. The site is configured for `https://arvindchandra.github.io/personal-finance-simplified`.
+4. The site is configured for the custom domain `https://personalfinancesimplified.org` in `zola.toml`.
 
 ## Customize
 
