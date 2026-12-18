@@ -6,10 +6,42 @@
   <meta name="description" content="{% block description %}{{ config.description }}{% endblock description %}">
   <meta name="theme-color" content="#f6f5ef">
   <meta property="og:title" content="{% block og_title %}{{ config.title }}{% endblock og_title %}">
-  <meta property="og:description" content="{{ config.description }}">
+  <meta property="og:description" content="{% block og_description %}{{ config.description }}{% endblock og_description %}">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{% block twitter_title %}{{ config.title }}{% endblock twitter_title %}">
+  <meta name="twitter:description" content="{% block twitter_description %}{{ config.description }}{% endblock twitter_description %}">
+  <meta name="twitter:image" content="{{ config.extra.spotify_cover_url }}">
+  <link rel="alternate" type="application/rss+xml" title="{{ config.extra.show_name }} podcast RSS feed" href="https://anchor.fm/s/114d1d4bc/podcast/rss">
   <meta property="og:image" content="{{ config.extra.spotify_cover_url }}">
   <title>{% block title %}{{ config.title }}{% endblock title %}</title>
   <link rel="icon" href="{{ get_url(path='favicon.svg') }}">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "PodcastSeries",
+    "name": "Personal Finance Simplified",
+    "alternateName": "PFS",
+    "description": "Personal Finance Simplified is an educational personal finance podcast for college students, first-jobbers, and young adults. Hosted by Ishiekaa Chandrra, it explains everyday money topics in clear, practical language without confusing jargon.",
+    "url": "https://personalfinancesimplified.org/",
+    "image": "https://personalfinancesimplified.org/personal-finance-simplified-cover.jpg",
+    "inLanguage": "en-US",
+    "genre": ["Personal Finance", "Financial Education"],
+    "creator": {
+      "@type": "Person",
+      "name": "Ishiekaa Chandrra"
+    },
+    "webFeed": "https://anchor.fm/s/114d1d4bc/podcast/rss",
+    "sameAs": [
+      "https://open.spotify.com/show/033NX08emmRNCpkIY294pi",
+      "https://podcasts.apple.com/us/podcast/personal-finance-simplified/id6791348103"
+    ],
+    "audience": {
+      "@type": "Audience",
+      "audienceType": "College students, first-jobbers, and young adults learning to manage money"
+    }
+  }
+  </script>
   <link rel="stylesheet" href="{{ get_url(path='site.css') }}">
 </head>
 <body>
