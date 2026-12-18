@@ -1,6 +1,10 @@
 {% extends "base.html" %}
 
-{% block title %}{{ config.extra.show_name }} — {{ config.extra.tagline }}{% endblock title %}
+{% block title %}Personal Finance Simplified Podcast | Practical Money Advice for Young Adults{% endblock title %}
+{% block description %}Personal Finance Simplified is a personal finance podcast for college students, first-jobbers, and young adults. Host Ishiekaa Chandrra explains budgeting, saving, credit, investing, taxes, insurance, and everyday money decisions in clear, practical language.{% endblock description %}
+{% block og_description %}A practical personal finance podcast for college students, first-jobbers, and young adults. Clear explanations of budgeting, saving, credit, investing, and everyday money decisions.{% endblock og_description %}
+{% block twitter_title %}Personal Finance Simplified Podcast | Practical Money Advice{% endblock twitter_title %}
+{% block twitter_description %}A personal finance podcast for college students, first-jobbers, and young adults. Make money make sense with clear, practical explanations.{% endblock twitter_description %}
 
 {% block content %}
 {% set episodes = get_section(path="episodes/_index.md") %}
@@ -23,6 +27,12 @@
     <img src="{{ config.extra.spotify_cover_url }}" alt="Personal Finance Simplified podcast cover art" width="300" height="300">
   </div>
   <span class="hero-index" aria-hidden="true">PFS / MONEY, MADE CLEAR</span>
+</section>
+
+<section class="topics-section section-wrap" aria-labelledby="topics-heading">
+  <p class="eyebrow">What you’ll learn</p>
+  <h2 id="topics-heading">Personal finance for <span>real life.</span></h2>
+  <p>Explore practical, beginner-friendly conversations about budgeting, bank accounts, saving and emergency funds, credit cards and credit scores, investing, retirement accounts, student loans, taxes, insurance, buying a car, renting your first apartment, and building long-term wealth. Episodes are designed to help young adults understand financial concepts and make more informed everyday money decisions.</p>
 </section>
 
 <section class="latest-section section-wrap">
