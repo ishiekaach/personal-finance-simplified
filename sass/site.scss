@@ -344,3 +344,16 @@ h1, h2, h3, p { margin-top: 0; }
 .episode-art-mark, .host-initial, .guest-monogram {
   font-style: italic;
 }
+
+
+/* Cohesive, quieter episode artwork palette */
+.live-dot {
+  background: var(--orange);
+  box-shadow: 0 0 0 3px rgb(52 129 93 / 13%);
+}
+.episode-art-coral { background: #dce8df; }
+.episode-art-blue { background: #e8eee7; }
+.episode-art-yellow { background: #eee9d9; }
+.episode-art::before { border-color: rgb(29 40 34 / 22%); }
+.episode-art::after { border-color: rgb(29 40 34 / 17%); }
+.episode-art-spark { color: var(--orange); }
