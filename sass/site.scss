@@ -483,3 +483,9 @@ h1, h2, h3, p { margin-top: 0; }
   .topic-number { margin-bottom: 14px; }
   .topic-card > p { min-height: 0; }
 }
+
+/* Alternating homepage section backgrounds: cream, sage, cream, sage, cream. */
+.topics-band { background: #e8eee7; }
+.latest-section { background: var(--paper); }
+.listen-section { background: #e8eee7; }
+.contact-section { background: var(--paper); }
