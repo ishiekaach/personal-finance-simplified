@@ -2,8 +2,33 @@
 
 {% block title %}{{ page.title }} — {{ config.extra.show_name }}{% endblock title %}
 {% block description %}{{ page.description }}{% endblock description %}
+{% block og_description %}{{ page.description }}{% endblock og_description %}
+{% block twitter_title %}{{ page.title }} | Personal Finance Simplified{% endblock twitter_title %}
+{% block twitter_description %}{{ page.description }}{% endblock twitter_description %}
 
 {% block content %}
+{% block episode_structured_data %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PodcastEpisode",
+  "name": {{ page.title | json_encode | safe }},
+  "description": {{ page.description | json_encode | safe }},
+  "url": {{ page.permalink | json_encode | safe }},
+  "datePublished": "{{ page.date }}",
+  "timeRequired": "{{ page.extra.duration }}",
+  "partOfSeries": {
+    "@type": "PodcastSeries",
+    "name": "Personal Finance Simplified",
+    "url": "https://personalfinancesimplified.org/"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Ishiekaa Chandrra"
+  }
+}
+</script>
+{% endblock episode_structured_data %}
 <article class="episode-page section-wrap">
   <a class="back-link" href="{{ get_url(path='@/episodes/_index.md') }}"><span aria-hidden="true">←</span> Recent episodes</a>
   <header class="episode-page-header">
