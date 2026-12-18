@@ -375,3 +375,111 @@ h1, h2, h3, p { margin-top: 0; }
   font-weight: 600;
   letter-spacing: -.015em;
 }
+
+
+/* Dedicated learning topics section */
+.topics-band {
+  width: 100%;
+  padding: 88px max(40px, calc((100% - 1060px) / 2)) 76px;
+  background: #e8eee7;
+}
+.topics-inner { width: 100%; max-width: 1060px; margin: 0 auto; }
+.topics-intro { max-width: 590px; margin-bottom: 36px; }
+.topics-intro .eyebrow { margin-bottom: 12px; }
+.topics-intro h2 {
+  margin: 0;
+  font-size: clamp(37px, 5vw, 55px);
+  font-weight: 600;
+  letter-spacing: -.07em;
+  line-height: 1;
+}
+.topics-intro h2 span {
+  color: var(--orange);
+  font-family: var(--serif);
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: -.06em;
+}
+.topics-intro > p:last-child {
+  max-width: 490px;
+  margin: 16px 0 0;
+  color: #626b63;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.topics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.topic-card {
+  min-height: 255px;
+  padding: 23px 22px 24px;
+  border: 1px solid #d2ddd2;
+  background: rgb(246 245 239 / 72%);
+}
+.topic-number {
+  display: block;
+  margin-bottom: 24px;
+  color: var(--orange);
+  font-family: var(--serif);
+  font-size: 16px;
+  font-style: italic;
+}
+.topic-card h3 {
+  margin: 0 0 9px;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -.04em;
+}
+.topic-card > p {
+  min-height: 44px;
+  margin: 0 0 15px;
+  color: #687168;
+  font-size: 11px;
+  line-height: 1.65;
+}
+.topic-card ul {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 13px 0 0;
+  border-top: 1px solid #d9e0d7;
+  list-style: none;
+}
+.topic-card li {
+  position: relative;
+  padding-left: 13px;
+  color: #465149;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.topic-card li::before {
+  position: absolute;
+  top: .55em;
+  left: 0;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--orange);
+  content: "";
+}
+.topics-footnote {
+  margin: 24px 0 0;
+  color: #6d776e;
+  font-size: 10px;
+  letter-spacing: .02em;
+}
+@media (max-width: 800px) {
+  .topics-band { padding: 68px 24px 62px; }
+  .topics-grid { gap: 10px; }
+  .topic-card { padding: 19px 16px; }
+}
+@media (max-width: 600px) {
+  .topics-band { padding: 58px 18px 52px; }
+  .topics-intro { margin-bottom: 27px; }
+  .topics-grid { grid-template-columns: 1fr; gap: 10px; }
+  .topic-card { min-height: 0; padding: 20px; }
+  .topic-number { margin-bottom: 14px; }
+  .topic-card > p { min-height: 0; }
+}
