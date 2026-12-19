@@ -8,7 +8,7 @@ default_language = "en"
 [extra]
 show_name = "Personal Finance Simplified"
 creator_name = "Ishiekaa Chandrra"
-contact_email = "ish.personalfinancesimplified@gmail.com"
+contact_email = "hello@personalfinancesimplified.org"
 tagline = "Make money make sense."
 intro = "A practical personal finance podcast for college students, first-jobbers, and young adults figuring out their twenties. Hosted by Ishiekaa Chandrra, with clear explanations, useful advice, and no confusing jargon."
 spotify_url = "https://open.spotify.com/show/033NX08emmRNCpkIY294pi"
